@@ -11,7 +11,7 @@
 - Platform: Android 7.0 and newer. Languages: English, Turkish. Age: 13+.
 - 60 levels in 3 worlds, boards from 3×4 to 5×6, up to 3 stars per level, no timer in the levels.
 - 12 special cards (8 mischievous, 4 helpful), 3 helpers, an Endless mode that is open from the start.
-- 18 card decks to collect from boxes opened with coins earned by playing; boxes are never sold for money.
+- 31 card decks to collect from boxes opened with coins earned by playing; boxes are never sold for money.
 - Privacy: no account, progress stays on the phone, plays offline; the optional ads use Google AdMob.
 - Developer: [Foxel Apps & Games](https://hardsteelgames.github.io/) · hardsteelgames@gmail.com
 

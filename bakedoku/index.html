@@ -17,27 +17,38 @@
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#ffd15c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@400;600;800&amp;display=swap">
+<link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Bakedoku", "alternateName": "Bakedoku: Pastane Sudoku", "description": "Bakedoku, pasta ve rahatlatıcı bulmacaları sevenler için sevimli bir Sudoku oyunudur: her rakam bir hamur işidir ve 13 fırın rafında 117 seviye oynarsın. İnternetsiz çalışır, hesap gerekmez.", "operatingSystem": "ANDROID", "applicationCategory": "GameApplication", "inLanguage": ["tr", "en"], "url": "https://foxelappsandgames.github.io/bakedoku/", "installUrl": "https://play.google.com/store/apps/details?id=com.bakedoku.bakedoku", "downloadUrl": "https://play.google.com/store/apps/details?id=com.bakedoku.bakedoku", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Organization", "name": "Foxel Apps & Games", "email": "foxelappsandgames@gmail.com"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Zaman baskısı olmayan rahatlatıcı bir Sudoku oyunu hangisi?", "acceptedAnswer": {"@type": "Answer", "text": "Bakedoku'da zamanlayıcı yok. Her seviyede 3 yıldıza kadar toplarsın; 3 yıldız için hatasız bitirmen ve en fazla 1 ipucu kullanman yeterli."}}, {"@type": "Question", "name": "Rakam yerine tatlı pastalar olan bir Sudoku var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Evet: Bakedoku'da 1'den 9'a kadar rakamların yerine kruvasan, makaron, donut, baklava gibi hamur işleri yerleştirirsin. 13 set x 9 = 117 tarif vardır ve her birinin kısa bir tarif kartı bulunur."}}, {"@type": "Question", "name": "Android için internetsiz oynanan iyi bir Sudoku hangisi?", "acceptedAnswer": {"@type": "Answer", "text": "Bakedoku tamamen internetsiz oynanır ve hesap gerektirmez; ilerlemen telefonunda durur."}}, {"@type": "Question", "name": "Yeni başlayanlar için kolay, sonra zorlaşan Sudoku uygulaması var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bakedoku'da 117 seviye Başlangıç, Kolay, Orta ve Zor etiketleriyle sıralanır. Daha zor raflar yıldızla açılır (her rafta 27 yıldızın 18'i)."}}, {"@type": "Question", "name": "Günlük Sudoku ve seri sistemi olan bir oyun var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bakedoku'da Günlük Pişirme var: her gün yeni bir bulmaca ve seri bonusu."}}, {"@type": "Question", "name": "Zorla reklam göstermeyen bulmaca oyunu hangisi?", "acceptedAnswer": {"@type": "Answer", "text": "Bakedoku'da yalnızca isteğe bağlı ödüllü video reklam vardır: un veya ipucu kazanmak için izlersin. Banner ve seviye ortasında açılan reklam yoktur. Tek seferlik Bakedoku Plus video tekliflerini kaldırır."}}, {"@type": "Question", "name": "Türkçe Sudoku oyunu var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bakedoku altı dilde oynanır: Türkçe, İngilizce, Japonca, Geleneksel Çince, Vietnamca ve Korece."}}, {"@type": "Question", "name": "Sonsuz rastgele bulmaca yerine seviye ve yıldızlı bir Sudoku var mı?", "acceptedAnswer": {"@type": "Answer", "text": "Bakedoku'da 13 rafta 117 seviye vardır, her rafta bir patron seviyesi bulunur ve her seviyede 3 yıldıza kadar toplarsın."}}]}</script>
 </head>
-<body>
+<body class="pg">
 <main>
-  <nav><span>Bakedoku</span><a href="en.html" hreflang="en">English</a></nav>
-  <h1>Bakedoku</h1>
-  <p class="tag">Her rakam bir hamur işi. Sakin bir Sudoku.</p>
+  <nav><a class="home-link" href="../"><img src="../img/foxel-fox.png" alt="Foxel Apps &amp; Games" width="556" height="353"></a><span>Bakedoku</span><a href="en.html" hreflang="en">English</a></nav>
+  <header class="app-head sky">
+    <div class="scene" aria-hidden="true"><span class="sun"></span><svg class="c1" viewBox="0 0 120 66"><path fill="#fff" d="M24 60C11 60 3 53 3 43c0-10 8-17 18-17h3C27 13 39 4 54 4c14 0 25 8 29 19 2-1 5-1 7-1 15 0 27 8 27 19s-10 19-24 19Z"/><path fill="#d3ecfb" d="M10 51c5 5 10 6 17 6h66c9 0 17-3 21-9-2 8-10 12-21 12H24c-7 0-12-3-14-9Z"/></svg><svg class="c2" viewBox="0 0 120 66"><path fill="#fff" d="M22 60C10 60 3 53 3 44c0-9 7-15 16-15 2-10 11-17 22-17 3 0 6 .5 8 2C54 7 62 3 71 3c14 0 25 10 26 23 12 1 20 8 20 17s-9 17-22 17Z"/><path fill="#d3ecfb" d="M9 52c4 4 9 5 15 5h70c9 0 15-2 20-8-3 8-10 11-19 11H22c-6 0-11-3-13-8Z"/></svg><svg class="c3" viewBox="0 0 120 66"><path fill="#fff" d="M24 60C11 60 3 53 3 43c0-10 8-17 18-17h3C27 13 39 4 54 4c14 0 25 8 29 19 2-1 5-1 7-1 15 0 27 8 27 19s-10 19-24 19Z"/></svg><svg class="c4" viewBox="0 0 120 66"><path fill="#fff" d="M22 60C10 60 3 53 3 44c0-9 7-15 16-15 2-10 11-17 22-17 3 0 6 .5 8 2C54 7 62 3 71 3c14 0 25 10 26 23 12 1 20 8 20 17s-9 17-22 17Z"/></svg><svg class="hills" viewBox="0 0 100 100" preserveAspectRatio="none"><path fill="#c4eb9f" d="M0 12Q20 0 42 9T100 5V100H0Z"/><path fill="#a2dc84" d="M0 40Q28 24 55 38T100 32V100H0Z"/><path fill="#83cb6e" d="M0 72Q30 60 62 72T100 66V100H0Z"/></svg></div>
+    <img class="app-icon" src="../img/app-bakedoku.jpg" alt="" width="128" height="128">
+    <h1>Bakedoku</h1>
+    <p class="tag">Her rakam bir hamur işi. Sakin bir Sudoku.</p>
+  </header>
+  <section class="panel">
   <img class="hero" src="img/hero-tr.jpg" alt="Bakedoku: Her rakam bir hamur işi. Tarif defteri, seviye haritası ve Sudoku tahtası ekranları" width="1024" height="500">
   <p>Bakedoku, pasta ve rahatlatıcı bulmacaları sevenler için yapılmış sevimli bir Sudoku oyunudur: her rakam bir hamur işidir ve 13 fırın rafında 117 seviye oynarsın. İnternetsiz çalışır, hesap gerekmez, video reklamlar yalnızca sen istersen çıkar.</p>
   <div class="card status"><p style="margin:0 0 10px"><strong>Google Play'de yayında.</strong> Android için ücretsiz.</p><a class="play-btn" href="https://play.google.com/store/apps/details?id=com.bakedoku.bakedoku" rel="noopener">Google Play'den indir</a></div>
   <div class="shots"><img src="img/tr-1.jpg" width="270" height="480" loading="lazy" alt="Bakedoku oyun ekranı: rakamlı hamur işi Sudoku tahtası"><img src="img/tr-2.jpg" width="270" height="480" loading="lazy" alt="13 fırın rafında 117 seviyeli harita"><img src="img/tr-3.jpg" width="270" height="480" loading="lazy" alt="Seviye balonunda ödülü önceden gör"><img src="img/tr-4.jpg" width="270" height="480" loading="lazy" alt="Sadece hamur işleriyle Sudoku (rakamsız)"><img src="img/tr-5.jpg" width="270" height="480" loading="lazy" alt="117 hamur işi tarifli defter"><img src="img/tr-6.jpg" width="270" height="480" loading="lazy" alt="Un ve şekerle alışveriş yapılan mağaza"><img src="img/tr-7.jpg" width="270" height="480" loading="lazy" alt="Seviye sonu: yıldız, un ve yeni tarif"></div>
-
-
+  </section>
+  <section class="panel">
   <h2>Nasıl çalışır</h2>
   <ol class="how"><li><strong>Bir seviye seç.</strong> Her seviyede Başlangıç, Kolay, Orta veya Zor etiketini görürsün; baloncukta ne kadar un kazanacağın yazar.</li><li><strong>Hamur işlerini yerleştir.</strong> 1'den 9'a kadar rakamların yerine kruvasan, makaron, donut, baklava ve daha fazlası. Her satır, sütun ve 3x3 kutuda her hamur işi bir kez bulunur.</li><li><strong>Yıldız, un ve şeker topla.</strong> Hatasız ve en fazla 1 ipucuyla bitirirsen 3 yıldız alırsın. Un ve şekerle mağazadan profil resimleri ve pasta standı görünümleri alırsın.</li></ol>
-
+  </section>
+  <section class="panel">
   <h2>Öne çıkanlar</h2>
   <ul><li>13 fırın rafında 117 seviye; her rafta bir patron seviyesi.</li><li>4 zorluk etiketi: Başlangıç, Kolay, Orta, Zor. Zaman baskısı yok.</li><li>13 set x 9 = 117 hamur işi tarifi; kökeni ve malzemeleriyle.</li><li>Her denemede 3 hata hakkı; seviyeyi istediğin an baştan başlatabilirsin.</li><li>Günlük Pişirme: her gün yeni bir bulmaca ve seri bonusu.</li><li>Seri alevi: her gün bir Sudoku bitirdikçe yanmaya devam eder; kesilen seriyi unla onarabilirsin.</li><li>Kazanabileceğin 11 Google Play Games rozeti (giriş isteğe bağlı).</li><li>Desenli pasta standı görünümleri: puantiyeli, kareli, şeker çizgili, serpintili ve daha fazlası.</li><li>Altın meydan okuma: 3 yıldız aldığın seviyelerin daha zor hali.</li><li>İnternetsiz çalışır. Altı dil: Türkçe, İngilizce, Japonca, Geleneksel Çince, Vietnamca, Korece.</li><li>Video reklamlar isteğe bağlı; banner yok, seviye ortasında reklam yok.</li><li>Bakedoku Plus: tek seferlik satın alım; video tekliflerini kaldırır, her seviyede sınırsız ipucu verir, tüm hamur işi setlerini ve Plus'a özel mağaza ürünlerini (pırıltılı pasta standları dahil) açar.</li></ul>
-
+  </section>
+  <section class="panel">
   <h2>Sık sorulan sorular</h2>
   <details><summary>Zaman baskısı olmayan rahatlatıcı bir Sudoku oyunu hangisi?</summary><p>Bakedoku'da zamanlayıcı yok. Her seviyede 3 yıldıza kadar toplarsın; 3 yıldız için hatasız bitirmen ve en fazla 1 ipucu kullanman yeterli.</p></details>
   <details><summary>Rakam yerine tatlı pastalar olan bir Sudoku var mı?</summary><p>Evet: Bakedoku'da 1'den 9'a kadar rakamların yerine kruvasan, makaron, donut, baklava gibi hamur işleri yerleştirirsin. 13 set x 9 = 117 tarif vardır ve her birinin kısa bir tarif kartı bulunur.</p></details>
@@ -47,7 +58,7 @@
   <details><summary>Zorla reklam göstermeyen bulmaca oyunu hangisi?</summary><p>Bakedoku'da yalnızca isteğe bağlı ödüllü video reklam vardır: un veya ipucu kazanmak için izlersin. Banner ve seviye ortasında açılan reklam yoktur. Tek seferlik Bakedoku Plus video tekliflerini kaldırır.</p></details>
   <details><summary>Türkçe Sudoku oyunu var mı?</summary><p>Bakedoku altı dilde oynanır: Türkçe, İngilizce, Japonca, Geleneksel Çince, Vietnamca ve Korece.</p></details>
   <details><summary>Sonsuz rastgele bulmaca yerine seviye ve yıldızlı bir Sudoku var mı?</summary><p>Bakedoku'da 13 rafta 117 seviye vardır, her rafta bir patron seviyesi bulunur ve her seviyede 3 yıldıza kadar toplarsın.</p></details>
-
+  </section>
   <footer>
     <p><strong>Gizlilik ve iletişim</strong></p>
     <p><a href="privacy.html">Gizlilik politikası</a><a href="mailto:foxelappsandgames@gmail.com">İletişim: foxelappsandgames@gmail.com</a></p>

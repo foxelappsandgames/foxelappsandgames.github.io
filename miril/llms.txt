@@ -11,11 +11,11 @@
 - Counters show total smoke-free days and cigarettes not smoked; nothing resets, no streaks.
 - Privacy: notebook stored encrypted on the phone, no analytics, no account needed; optional Google sign-in backup.
 - Not a medical device or a treatment.
-- Developer: [Foxel Apps & Games](https://hardsteelgames.github.io/) · hardsteelgames@gmail.com
+- Developer: [Foxel Apps & Games](https://foxelappsandgames.github.io/) · foxelappsandgames@gmail.com
 
 ## Pages
 
-- [Mırıl (Türkçe)](https://hardsteelgames.github.io/miril/): tanıtım ve sık sorulan sorular
-- [Mırıl (English)](https://hardsteelgames.github.io/miril/en.html): overview and FAQ
-- [Gizlilik politikası / Privacy policy](https://hardsteelgames.github.io/miril/privacy.html)
-- [Hesap ve veri silme / Account and data deletion](https://hardsteelgames.github.io/miril/delete-account.html)
+- [Mırıl (Türkçe)](https://foxelappsandgames.github.io/miril/): tanıtım ve sık sorulan sorular
+- [Mırıl (English)](https://foxelappsandgames.github.io/miril/en.html): overview and FAQ
+- [Gizlilik politikası / Privacy policy](https://foxelappsandgames.github.io/miril/privacy.html)
+- [Hesap ve veri silme / Account and data deletion](https://foxelappsandgames.github.io/miril/delete-account.html)

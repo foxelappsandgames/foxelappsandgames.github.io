@@ -13,10 +13,10 @@
 - 12 special cards (8 mischievous, 4 helpful), 3 helpers, an Endless mode that is open from the start.
 - 31 card decks to collect from boxes opened with coins earned by playing; boxes are never sold for money.
 - Privacy: no account, progress stays on the phone, plays offline; the optional ads use Google AdMob.
-- Developer: [Foxel Apps & Games](https://hardsteelgames.github.io/) · hardsteelgames@gmail.com
+- Developer: [Foxel Apps & Games](https://foxelappsandgames.github.io/) · foxelappsandgames@gmail.com
 
 ## Pages
 
-- [Foxfect Pairs (English)](https://hardsteelgames.github.io/foxfect-pairs/en.html): overview, screenshots and FAQ
-- [Foxfect Pairs (Türkçe)](https://hardsteelgames.github.io/foxfect-pairs/): tanıtım, ekran görüntüleri ve sık sorulan sorular
-- [Privacy policy / Gizlilik politikası](https://hardsteelgames.github.io/foxfect-pairs/privacy.html)
+- [Foxfect Pairs (English)](https://foxelappsandgames.github.io/foxfect-pairs/en.html): overview, screenshots and FAQ
+- [Foxfect Pairs (Türkçe)](https://foxelappsandgames.github.io/foxfect-pairs/): tanıtım, ekran görüntüleri ve sık sorulan sorular
+- [Privacy policy / Gizlilik politikası](https://foxelappsandgames.github.io/foxfect-pairs/privacy.html)

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hardsteelgames.github.io/sitemap.xml
+Sitemap: https://foxelappsandgames.github.io/sitemap.xml

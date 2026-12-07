@@ -4,7 +4,7 @@
 
 ## Apps
 
-- [Focus Room](https://foxelappsandgames.github.io/odak-odasi/en.html): Stay off your phone, focus, decorate your room. (On Google Play)
+- [Focus Room](https://foxelappsandgames.github.io/odak-odasi/en.html): A cozy study and focus timer: flip your phone, stay focused, decorate your room. (On Google Play)
 - [Mırıl](https://foxelappsandgames.github.io/miril/en.html): A gentle cat who sits beside you while you quit smoking. (On Google Play)
 - [Bakedoku](https://foxelappsandgames.github.io/bakedoku/en.html): Every number is a pastry. A calm Sudoku. (On Google Play)
 - [Foxfect Pairs](https://foxelappsandgames.github.io/foxfect-pairs/en.html): A cozy card matching game with a fox. (Coming soon to Google Play)

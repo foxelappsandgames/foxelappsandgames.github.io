@@ -8,6 +8,7 @@
 - [Mırıl](https://foxelappsandgames.github.io/miril/en.html): A gentle cat who sits beside you while you quit smoking. (On Google Play)
 - [Bakedoku](https://foxelappsandgames.github.io/bakedoku/en.html): Every number is a pastry. A calm Sudoku. (On Google Play)
 - [Foxfect Pairs](https://foxelappsandgames.github.io/foxfect-pairs/en.html): A cozy card matching game with a fox. (Coming soon to Google Play)
+- [Foxfect Endless](https://foxelappsandgames.github.io/foxfect-endless/en.html): An endless memory card game with a fox story. (Coming soon to Google Play)
 
 ## Pages
 

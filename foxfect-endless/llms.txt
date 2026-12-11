@@ -1,0 +1,22 @@
+# Foxfect Endless: Card Match
+
+> Foxfect Endless: Card Match is an endless memory card game for players aged 13 and over who want a calm but tense pair-matching challenge, with limited lives, special cards and a short night-time story about a fox looking for a lost cub.
+
+Foxfect Endless: Card Match is an Android game by Foxel Apps & Games (package com.foxel.foxfectendless). It is in preparation for a closed test on Google Play; it is not yet released.
+
+## Facts
+- One board of 4 x 5 = 20 cards (10 pairs), no levels, no timer. After every 7 pairs new cards fill the gaps, the board is mixed and the player gets one life back.
+- 5 lives counted in halves: a miss costs half a life, a match restores half; heart cards add one full life.
+- 21 card faces: 10 normal (matching the same one 3 times in a game fires its power), 6 good (bonus star, heart, eye, golden heart, shield, multiplier), 5 bad (bomb, cold moon, shuffle, poison, fog).
+- 3 powers: Eye, Paw, Life. Ollo the owl sometimes flies in to help when lives run low (at most once per game).
+- Story "The Lost Cub": 8 nights (Foxi, Luni, Ollo, Nebu), unlocked by completing rounds.
+- Daily reward, daily and weekly quests, achievements, badges; 13 card backs, 6 themes, 13 fox accessories.
+- Plays offline, no account. Free with rewarded ads you can skip and in-app purchases; one-time ad-free pack.
+- English and Turkish. Accessibility: card symbols for colour blindness, reduce motion, high contrast, text size. For players aged 13 and over.
+
+## Pages
+- Turkish: https://foxelappsandgames.github.io/foxfect-endless/
+- English: https://foxelappsandgames.github.io/foxfect-endless/en.html
+- Privacy policy: https://foxelappsandgames.github.io/foxfect-endless/privacy.html
+- Terms of use: https://foxelappsandgames.github.io/foxfect-endless/terms.html
+- Contact: foxelappsandgames@gmail.com

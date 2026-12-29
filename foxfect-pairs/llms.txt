@@ -6,7 +6,7 @@
 
 ## Facts
 
-- Status: not released yet; coming soon to Google Play.
+- Status: available on Google Play: https://play.google.com/store/apps/details?id=com.foxel.foxfectpairs
 - Price: free to download. Ads are rewarded videos only: started by a button, or announced between levels and skippable; optional one-time purchases through Google Play, no subscription.
 - Platform: Android 7.0 and newer. Languages: English, Turkish.
 - 180 levels in 9 worlds, boards from 3×4 to 5×6, up to 3 stars per level, no timer in the levels.

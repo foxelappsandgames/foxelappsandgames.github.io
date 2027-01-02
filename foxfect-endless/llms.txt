@@ -2,7 +2,7 @@
 
 > Foxfect Endless: Card Match is an endless memory card game for players aged 13 and over who want a calm but tense pair-matching challenge, with limited lives, special cards and a short night-time story about a fox looking for a lost cub.
 
-Foxfect Endless: Card Match is an Android game by Foxel Apps & Games (package com.foxel.foxfectendless). It is in preparation for a closed test on Google Play; it is not yet released.
+Foxfect Endless: Card Match is an Android game by Foxel Apps & Games (package com.foxel.foxfectendless). It is available on Google Play: https://play.google.com/store/apps/details?id=com.foxel.foxfectendless
 
 ## Facts
 - One board of 4 x 5 = 20 cards (10 pairs), no levels, no timer. After every 7 pairs new cards fill the gaps, the board is mixed and the player gets one life back.
